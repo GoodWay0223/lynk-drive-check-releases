@@ -1,0 +1,9 @@
+{
+  "product": "LynkDriveCheck",
+  "version": "1.3.6.4",
+  "downloadUrl": "https://gitee.com/api/v5/repos/GoodWay0223/lynk-drive-check-releases/contents/LynkDriveCheck-1.3.6.4.exe?ref=master",
+  "sha256": "7A6B48E1468C4B4A6EA59CCE2CB6A602E1ED749E5B9AAE1DC2BF836B1A6761D0",
+  "sizeBytes": 300032,
+  "releasePage": "https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.4",
+  "notes": "修复简洁版与专业版快速来回切换后的卡顿；帮助页不再因专业版高度被拉伸；读取阶段显示更清晰。"
+}
