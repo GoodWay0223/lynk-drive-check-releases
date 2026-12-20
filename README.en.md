@@ -1,7 +1,7 @@
 # LynkDriveCheck Storage Detector
 
-Latest version: v1.3.6.16
+Latest version: v1.3.6.17
 SHA-256: 
-8203A5F40986CFE52E7396260CF8E5DACC2FEE8C5868618D060A30D4D2550091
+243BC213944FA93FC9AFB2927680F3D16EB9D793059734201B50927EA0581615
 
-Full-view and main-view recording-duration rows expose hover previews using original drawn mockups rather than real footage screenshots. Updates prefer Gitee and fall back to GitHub.
+Hover previews now use original fisheye mockups. The four-view image contains no vehicle outline, and the front view represents an external front ADAS camera position.

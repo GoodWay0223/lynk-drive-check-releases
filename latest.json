@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.16",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.16/LynkDriveCheck-1.3.6.16.exe",
-  "sha256": "8203A5F40986CFE52E7396260CF8E5DACC2FEE8C5868618D060A30D4D2550091",
-  "sizeBytes": 1643520,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.16",
-  "notes": "新增绘制版悬浮预览。全视和主视现在使用原创绘制示意图，不使用实拍录像截图，也不在注释中提及车架号遮挡。"
+  "version": "1.3.6.17",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.17/LynkDriveCheck-1.3.6.17.exe",
+  "sha256": "243BC213944FA93FC9AFB2927680F3D16EB9D793059734201B50927EA0581615",
+  "sizeBytes": 1857024,
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.17",
+  "notes": "重新制作鱼眼视角示意图。全视四格使用外部四向摄像头的环境画面，不显示车身轮廓。主视使用车头外部智驾摄像头视角，不显示车内仪表台。"
 }
