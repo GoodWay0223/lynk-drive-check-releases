@@ -1,13 +1,13 @@
-# 熊猫领克 07 / 08 四向行车记录仪 U 盘检测器
+# 熊猫领克 07 / 08 四向行车记录仪存储检测器
 
-Windows 单文件发布页，适用于领克 07、08 EM-P 双龙鹰一号版本的 U 盘检测参考。
+Windows 单文件发布页，支持 U 盘、移动固态硬盘和移动硬盘等 USB 存储设备。
 
 ## 最新版本
 
-- 版本：v1.3.6.4
-- [下载 Windows 单文件 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.4/LynkDriveCheck-1.3.6.4.exe)
-- [查看发行说明](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.4)
-- SHA-256：`7A6B48E1468C4B4A6EA59CCE2CB6A602E1ED749E5B9AAE1DC2BF836B1A6761D0`
+- 版本：v1.3.6.5
+- [下载 Windows 单文件 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.5/LynkDriveCheck-1.3.6.5.exe)
+- [查看发行说明](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.5)
+- SHA-256：`EB8AAA5282497DAA55F71B723DA2F0B9F35A6053BFAB39097DF243006814A851`
 
 ## 车机建议
 
