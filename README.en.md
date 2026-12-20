@@ -1,7 +1,7 @@
 # LynkDriveCheck Storage Detector
 
-Latest version: v1.3.6.15
+Latest version: v1.3.6.16
 SHA-256: 
-FDEA7A7D3359729D2CAEA42469E373700467FEF0E3BBADA35C37FA83BFFE1EF7
+8203A5F40986CFE52E7396260CF8E5DACC2FEE8C5868618D060A30D4D2550091
 
-Full and front-view recording-duration rows now expose hover previews. Updates prefer Gitee and fall back to GitHub.
+Full-view and main-view recording-duration rows expose hover previews using original drawn mockups rather than real footage screenshots. Updates prefer Gitee and fall back to GitHub.

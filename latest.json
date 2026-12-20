@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.15",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.15/LynkDriveCheck-1.3.6.15.exe",
-  "sha256": "FDEA7A7D3359729D2CAEA42469E373700467FEF0E3BBADA35C37FA83BFFE1EF7",
-  "sizeBytes": 774144,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.15",
-  "notes": "修复悬浮预览绑定位置。预览现在绑定在右侧预计可录时长卡片的全视和主视行，鼠标悬浮文字、图标或时长即可显示对应画面。"
+  "version": "1.3.6.16",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.16/LynkDriveCheck-1.3.6.16.exe",
+  "sha256": "8203A5F40986CFE52E7396260CF8E5DACC2FEE8C5868618D060A30D4D2550091",
+  "sizeBytes": 1643520,
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.16",
+  "notes": "新增绘制版悬浮预览。全视和主视现在使用原创绘制示意图，不使用实拍录像截图，也不在注释中提及车架号遮挡。"
 }
