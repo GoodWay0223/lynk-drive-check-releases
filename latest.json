@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.12",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.12/LynkDriveCheck-1.3.6.12.exe",
-  "sha256": "57441BFC252377C218F8CD01B6E6DAC097FE9A15E48B788C80DBE4E4D93C6C9C",
+  "version": "1.3.6.13",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.13/LynkDriveCheck-1.3.6.13.exe",
+  "sha256": "A2F555F9FF732654AA592462EC575CAE1EEFC5F98115709EC8EA3A79B3BBB35E",
   "sizeBytes": 774144,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.12",
-  "notes": "修复 Gitee 更新连接问题并增加 GitHub 备用更新源。优先使用 Gitee raw，失败时尝试 GitHub raw 和 GitHub API。下载时自动尝试可用来源并校验文件大小和 SHA-256。"
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.13",
+  "notes": "更新清单请求加入缓存破除参数，避免 Gitee 或 GitHub CDN 暂时返回旧版本。继续使用 Gitee 国内优先、GitHub raw 和 GitHub API 备用，并校验文件大小与 SHA-256。"
 }
