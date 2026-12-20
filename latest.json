@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.14",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.14/LynkDriveCheck-1.3.6.14.exe",
-  "sha256": "0BE5FF5C6F5965C322D097118E0CDF5357C2B8338904ED6175AA052FD07A3F34",
+  "version": "1.3.6.15",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.15/LynkDriveCheck-1.3.6.15.exe",
+  "sha256": "06DB7372AF624245CBB0321CD67E35B8086CC1D7507A7AB25A33B0DEBDBC3551",
   "sizeBytes": 774144,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.14",
-  "notes": "修复全视和主视悬浮预览无法触发的问题。现在文字、图标和整行都可触发预览卡片。继续使用 Gitee 国内优先、GitHub 备用更新源。"
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.15",
+  "notes": "修复悬浮预览绑定位置。预览现在绑定在右侧预计可录时长卡片的全视和主视行，鼠标悬浮文字、图标或时长即可显示对应画面。"
 }
