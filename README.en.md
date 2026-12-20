@@ -1,9 +1,8 @@
 # LynkDriveCheck Storage Detector
 
-Windows single-file release page for USB storage devices used with Lynk 07 / 08 four-channel dashcam recording.
+Windows single-file release page for Lynk 07 / 08 four-channel dashcam storage checks.
 
-## Latest release
+Latest version: v1.3.6.11
+SHA-256: AF97C864CBCC126FB80A6BD83437EE85A2C445BD5171FAE525DE85C1F70E0664
 
-- Version: v1.3.6.7
-- Windows EXE: `LynkDriveCheck-1.3.6.7.exe`
-- SHA-256: `F1D55FE5BB132783D64B75025AB20D1255045CE72A02CE02ABB86EA26262A415`
+Updates prefer Gitee and fall back to GitHub. Download size and SHA-256 are verified.
