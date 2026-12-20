@@ -5,8 +5,8 @@ Windows 单文件发布页，支持 U 盘、移动固态硬盘和移动硬盘等
 ## 最新版本
 
 - 版本：v1.3.6.15
-- 下载 Windows 单文件 EXE：LynkDriveCheck-1.3.6.15.exe`r
-- SHA-256：$hash`r
+- SHA-256：
+FDEA7A7D3359729D2CAEA42469E373700467FEF0E3BBADA35C37FA83BFFE1EF7
 
 ## 悬浮预览
 

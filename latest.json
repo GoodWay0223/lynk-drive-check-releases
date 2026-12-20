@@ -2,7 +2,7 @@
   "product": "LynkDriveCheck",
   "version": "1.3.6.15",
   "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.15/LynkDriveCheck-1.3.6.15.exe",
-  "sha256": "06DB7372AF624245CBB0321CD67E35B8086CC1D7507A7AB25A33B0DEBDBC3551",
+  "sha256": "FDEA7A7D3359729D2CAEA42469E373700467FEF0E3BBADA35C37FA83BFFE1EF7",
   "sizeBytes": 774144,
   "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.15",
   "notes": "修复悬浮预览绑定位置。预览现在绑定在右侧预计可录时长卡片的全视和主视行，鼠标悬浮文字、图标或时长即可显示对应画面。"
