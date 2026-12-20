@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.5",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.5/LynkDriveCheck-1.3.6.5.exe",
-  "sha256": "EB8AAA5282497DAA55F71B723DA2F0B9F35A6053BFAB39097DF243006814A851",
-  "sizeBytes": 300544,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.5",
-  "notes": "改名为存储检测器；支持 U 盘、移动固态硬盘和移动硬盘等 USB 存储设备；保留简洁版与专业版切换和稳定性检测。"
+  "version": "1.3.6.6",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.6/LynkDriveCheck-1.3.6.6.exe",
+  "sha256": "732DC699A30BBA1429EDE80EAB2F8817BDAAD9681227027FBB6C3C54D4EF3A9F",
+  "sizeBytes": 771072,
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.6",
+  "notes": "优化默认窗口比例和顶部留白；更新 07/08 产品名称，成功结果显示绿色勾和适合四向行车记录；保留 USB 存储设备检测、读写速度、稳定性和容量抽样校验。"
 }

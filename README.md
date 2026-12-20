@@ -4,10 +4,9 @@ Windows 单文件发布页，支持 U 盘、移动固态硬盘和移动硬盘等
 
 ## 最新版本
 
-- 版本：v1.3.6.5
-- [下载 Windows 单文件 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.5/LynkDriveCheck-1.3.6.5.exe)
-- [查看发行说明](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.5)
-- SHA-256：`EB8AAA5282497DAA55F71B723DA2F0B9F35A6053BFAB39097DF243006814A851`
+- 版本：v1.3.6.6
+- 下载 Windows 单文件 EXE：`LynkDriveCheck-1.3.6.6.exe`
+- SHA-256：`732DC699A30BBA1429EDE80EAB2F8817BDAAD9681227027FBB6C3C54D4EF3A9F`
 
 ## 车机建议
 
