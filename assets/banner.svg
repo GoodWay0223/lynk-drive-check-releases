@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">熊猫领克 07/08 四向行车记录仪存储检测器</title>
+  <desc id="desc">Windows 本地存储检测工具的项目头图</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081A43"/><stop offset="0.55" stop-color="#123E8A"/><stop offset="1" stop-color="#2467D8"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9CC5FF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".15"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#04102B" flood-opacity=".38"/></filter>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1110" cy="-10" r="240" fill="#76A9FF" opacity=".12"/>
+  <circle cx="1200" cy="300" r="210" fill="#A8D4FF" opacity=".1"/>
+  <path d="M0 292 C260 220 390 330 620 258 S1010 198 1280 250" fill="none" stroke="url(#glow)" stroke-width="2" opacity=".75"/>
+  <g transform="translate(74 68)" filter="url(#shadow)">
+    <rect x="0" y="22" width="156" height="112" rx="30" fill="#F7FBFF"/>
+    <circle cx="55" cy="78" r="28" fill="#0B2357"/>
+    <circle cx="55" cy="78" r="12" fill="#71A9FF"/>
+    <circle cx="112" cy="78" r="38" fill="#0B2357" stroke="#4F88FF" stroke-width="8"/>
+    <circle cx="112" cy="78" r="15" fill="#EAF4FF"/>
+    <circle cx="132" cy="38" r="7" fill="#FF5E67"/>
+    <rect x="151" y="56" width="34" height="46" rx="12" fill="#DDEBFF"/>
+    <path d="M16 27 L36 2 L58 26 M99 25 L120 0 L139 25" fill="#0B2357"/>
+  </g>
+  <g font-family="Microsoft YaHei, Segoe UI, sans-serif" fill="#FFFFFF">
+    <text x="292" y="116" font-size="40" font-weight="700">熊猫领克 07/08</text>
+    <text x="292" y="169" font-size="36" font-weight="700">四向行车记录仪存储检测器</text>
+    <text x="296" y="213" font-size="19" fill="#D8E8FF">Windows 本地检测 · 写入优先 · exFAT 检查 · 四路节奏模拟</text>
+  </g>
+  <g transform="translate(296 250)" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">
+    <rect width="150" height="36" rx="18" fill="#FFFFFF" fill-opacity=".16" stroke="#B9D5FF" stroke-opacity=".55"/><text x="75" y="23" text-anchor="middle" fill="#FFFFFF">Windows 单文件</text>
+    <rect x="164" width="126" height="36" rx="18" fill="#FFFFFF" fill-opacity=".16" stroke="#B9D5FF" stroke-opacity=".55"/><text x="227" y="23" text-anchor="middle" fill="#FFFFFF">无需 AI</text>
+    <rect x="304" width="154" height="36" rx="18" fill="#FFFFFF" fill-opacity=".16" stroke="#B9D5FF" stroke-opacity=".55"/><text x="381" y="23" text-anchor="middle" fill="#FFFFFF">Gitee + GitHub</text>
+  </g>
+</svg>
