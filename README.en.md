@@ -1,7 +1,7 @@
 # LynkDriveCheck Storage Detector
 
-Latest version: v1.3.6.17
+Latest version: v1.3.6.18
 SHA-256: 
-243BC213944FA93FC9AFB2927680F3D16EB9D793059734201B50927EA0581615
+367FF411BA2D1AA17DFA30E48258DB6758A2C22F1D20654AF745257D65626AD9
 
-Hover previews now use original fisheye mockups. The four-view image contains no vehicle outline, and the front view represents an external front ADAS camera position.
+Restores the original real-footage hover previews. The blue license plate on the white vehicle in the main preview is locally pixelated.

@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.17",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.17/LynkDriveCheck-1.3.6.17.exe",
-  "sha256": "243BC213944FA93FC9AFB2927680F3D16EB9D793059734201B50927EA0581615",
-  "sizeBytes": 1857024,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.17",
-  "notes": "重新制作鱼眼视角示意图。全视四格使用外部四向摄像头的环境画面，不显示车身轮廓。主视使用车头外部智驾摄像头视角，不显示车内仪表台。"
+  "version": "1.3.6.18",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.18/LynkDriveCheck-1.3.6.18.exe",
+  "sha256": "367FF411BA2D1AA17DFA30E48258DB6758A2C22F1D20654AF745257D65626AD9",
+  "sizeBytes": 785408,
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.18",
+  "notes": "恢复原来的实拍悬浮预览图。全视和主视恢复为上一版原图，主视图中的白色车辆蓝色车牌做了精确局部马赛克，其他画面保持不变。悬浮注释不包含车架号说明。"
 }
