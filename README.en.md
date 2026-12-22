@@ -5,7 +5,7 @@
     <a href="https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/latest"><img src="https://img.shields.io/badge/Gitee-primary%20mirror-C62828?style=flat-square&logo=gitee" alt="Gitee" /></a>
     <a href="https://github.com/GoodWay0223/lynk-drive-check-releases/releases/latest"><img src="https://img.shields.io/badge/GitHub-backup%20mirror-181717?style=flat-square&logo=github" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Windows-8%2F8.1%2F10%2F11-2674D9?style=flat-square&logo=windows" alt="Windows" />
-    <img src="https://img.shields.io/badge/.NET%20Framework-4.0%2B-512BD4?style=flat-square&logo=dotnet" alt=".NET Framework" />
+    <img src="https://img.shields.io/badge/.NET%20Framework-4.5%2B-512BD4?style=flat-square&logo=dotnet" alt=".NET Framework" />
   </p>
 </div>
 
@@ -13,39 +13,48 @@
 
 ## Latest release
 
-**v1.3.6.18** · [Gitee download](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.18) · [GitHub download](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.18)
+**v1.3.6.23** · [中文版](README.md)
+
+[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.23.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.23/LynkDriveCheck-1.3.6.23.exe)
+
+Both links serve the same 826,368-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
 
 SHA-256
 
 ```text
-367FF411BA2D1AA17DFA30E48258DB6758A2C22F1D20654AF745257D65626AD9
+ADF24BF0A001BC1E39255902134A1DEDDB9B21B81EAA8792ED729D8E16BC6241
 ```
 
-## Features
+## What's new
 
-- exFAT, capacity, free-space and USB connection checks
-- Sustained write, four-way alternating write and full-view cadence simulation
-- Sampled readback verification with stall, disconnect and suspected expansion-disk warnings
-- Full-view and main-view recording-time estimates
-- Professional mode for safe, explicitly labelled internal data disks
-- Deep capacity verification and one-click diagnostic report
-- Confirmed quick format to exFAT for eligible removable single-partition volumes
-- Local-only operation without AI services, drivers or Python
+- Both modes now run the same four-channel test. The home screen reports the slower of the two aggregate write averages. Results from previous versions use a different workload.
+- If another copy is using the volume, the app waits and checks the device again. Start the test manually once the volume is free.
+- Switching back to simple mode clears internal drives from the list and keeps the report for the same external drive.
+- Copy the report as text, or use the image menu to copy the picture or save a PNG. Speed tests and capacity checks support both options.
+- Device details show the hardware information reported by Windows. The app does not infer flash type from transfer speeds.
+
+## How the test works
+
+Allow about 3½ to 4 minutes. The app writes to four files in turn for 90 seconds, switches to smaller writes for 60 seconds and simulates 60 seconds of recording using frame sizes from a Lynk & Co 07 EM-P sample. It then reads back samples from all eight benchmark files and cleans up temporary files. Slow or unresponsive devices may take longer.
+
+The vehicle recommends exFAT, at least 64 GB and at least 10 MB/s. The app applies a stricter test for write stability. It checks both aggregate averages and the slowest ten-second windows, stalls, recording delays and sample integrity. The 10 MB/s threshold is for all four channels combined. The single-view estimate uses the front camera from the four-channel sample.
 
 ## Screenshots
 
-![Home and speed curves](assets/hover.png)
+These examples use simulated devices and test data.
 
-![Professional mode](assets/pro-live.png)
+![Result and report buttons](assets/report-buttons.png)
 
-![Diagnostics](assets/dialog-Details.png)
+![Copy an image or save a PNG](assets/image-options.png)
 
-## Stack
+![Four-channel test in professional mode](assets/pro-live.png)
 
-C# and .NET Framework 4, WPF, Windows Storage WMI/CIM, Win32 native I/O, SHA-256 verification and PowerShell build scripts. Releases use Gitee as the mainland China source and GitHub as a fallback source.
+## Safety and privacy
 
-## Safety and scope
+Back up important files before testing. Use the default mode for external USB drives. Professional mode also shows eligible internal data volumes. Deep capacity verification writes to most of the available space. It can put existing files at risk on a counterfeit drive. Quick formatting erases the selected volume and requires separate confirmation and elevation.
 
-The tool writes temporary files only during a test and cleans them on normal completion. A crash, power loss or device disconnect can leave temporary files behind. Deep capacity verification writes substantially more data. Formatting erases the selected volume and requires a separate administrator confirmation.
+A crash, disconnection or loss of power may leave temporary files behind. The app analyses recording folders locally and does not upload recordings. Test the drive in your vehicle before relying on it.
 
-Supported targets are Windows 8, 8.1, 10 and 11. The executable is not commercially code-signed.
+## Platform and updates
+
+The single-file WPF app targets Windows 8, 8.1, 10 and 11 with .NET Framework 4.5 or newer. It requires no extra drivers or AI services. The app checks Gitee and GitHub for updates, prefers Gitee for matching versions, and verifies the size and SHA-256 of a download before replacing the current file. The executable is not commercially code-signed.
