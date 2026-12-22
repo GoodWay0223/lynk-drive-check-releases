@@ -14,19 +14,19 @@
 
 ## 下载最新版本
 
-当前稳定版为 **v1.3.6.23**。下载下方 EXE，放在电脑本地文件夹，双击即可运行。使用旧版的用户也可以点击首页右下角的版本号检查更新。
+当前稳定版为 **v1.3.6.24**。下载下方 EXE，放在电脑本地文件夹，双击即可运行。使用旧版的用户也可以点击首页右下角的版本号检查更新。
 
 | 发布源 | 适合场景 | 下载 |
 | --- | --- | --- |
-| [Gitee 国内发布源](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.23) | 中国大陆优先 | [下载 EXE](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.23.exe) |
-| [GitHub 备用发布源](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.23) | 海外或备用下载 | [下载 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.23/LynkDriveCheck-1.3.6.23.exe) |
+| [Gitee 国内发布源](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.24) | 中国大陆优先 | [下载 EXE](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.24.exe) |
+| [GitHub 备用发布源](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.24) | 海外或备用下载 | [下载 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.24/LynkDriveCheck-1.3.6.24.exe) |
 
-两个下载地址提供相同的 Windows 单文件（826,368 字节）。建议从上方链接直接下载 EXE，平台自动生成的源码压缩包包含多个历史版本。
+两个下载地址提供相同的 Windows 单文件（827,392 字节）。建议从上方链接直接下载 EXE，平台自动生成的源码压缩包包含多个历史版本。
 
 文件 SHA-256
 
 ```text
-ADF24BF0A001BC1E39255902134A1DEDDB9B21B81EAA8792ED729D8E16BC6241
+F8F4A8A047779B07E5D75ABFF955DD8043759A71F90A0951C83CA4CEBDA3C825
 ```
 
 [English](README.en.md)
@@ -130,7 +130,13 @@ ADF24BF0A001BC1E39255902134A1DEDDB9B21B81EAA8792ED729D8E16BC6241
 
 ### 快速格式化为 exFAT
 
-仅限已通过设备身份、分区和健康检查的单分区移动设备。格式化会清空目标分区，程序会要求管理员权限、备份确认和输入匹配盘符的确认短语。它不会重建分区表，也不能修复扩容盘、掉盘或闪存磨损。
+**快速格式化会删除所选分区的全部文件。** 请先备份。此功能只对已通过设备身份、分区和健康检查的单分区移动设备开放，需要管理员权限。
+
+1. 打开「其他工具」，选择快速格式化，按提示授权。
+2. 核对盘符、型号和容量，确认无误后勾选备份选项。
+3. 输入 **确认** 两个字。按钮解锁后，再核对按钮上的盘符，点击「清空并格式化」才会开始。完成前请勿拔出设备。
+
+格式化不会重建分区表，也不能修复扩容盘、掉盘或闪存磨损。
 
 ## 界面预览
 
@@ -158,6 +164,10 @@ ADF24BF0A001BC1E39255902134A1DEDDB9B21B81EAA8792ED729D8E16BC6241
 
 ![其他工具](assets/tools-done.png)
 
+### 快速格式化确认窗口
+
+![核对设备与盘符，输入确认后手动开始](assets/format-confirm.png)
+
 ## 技术栈
 
 - **C# / .NET Framework 4.5 及以上**，使用 Windows 系统自带的 C# 编译器构建单文件 EXE
@@ -184,7 +194,12 @@ ADF24BF0A001BC1E39255902134A1DEDDB9B21B81EAA8792ED729D8E16BC6241
 - 故障、断电或掉盘时仍可能遗留临时文件。遇到这种情况请先用 Windows 检查磁盘，再决定是否继续使用。
 - 深度验容和格式化都可能产生大量写入或清空数据，请在确认备份后操作。
 
-## v1.3.6.23 更新说明
+## v1.3.6.24 更新说明
+
+- 修复快速格式化窗口右侧的警告、输入框和按钮被截断的问题。长设备名可换行，窗口会随内容调整高度。
+- 确认口令简化为「确认」两个字。标题和操作按钮均显示目标盘符，保留备份勾选、管理员授权和设备复核。
+
+### v1.3.6.23
 
 修复同盘占用时误报「设备核对中断」、切回简洁版后仍列出内置盘的问题。测速和验容的复制图片、保存图片合并为「图片报告」。检测中不会弹出安装提示。
 

@@ -13,19 +13,24 @@
 
 ## Latest release
 
-**v1.3.6.23** · [中文版](README.md)
+**v1.3.6.24** · [中文版](README.md)
 
-[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.23.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.23/LynkDriveCheck-1.3.6.23.exe)
+[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.24.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.24/LynkDriveCheck-1.3.6.24.exe)
 
-Both links serve the same 826,368-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
+Both links serve the same 827,392-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
 
 SHA-256
 
 ```text
-ADF24BF0A001BC1E39255902134A1DEDDB9B21B81EAA8792ED729D8E16BC6241
+F8F4A8A047779B07E5D75ABFF955DD8043759A71F90A0951C83CA4CEBDA3C825
 ```
 
-## What's new
+## What's new in v1.3.6.24
+
+- The quick-format dialog now wraps long device names and adapts to the available window size. The warning, input field and action buttons stay visible.
+- Verify the drive letter, model and capacity, then tick the backup checkbox. Type **确认** to enable the button. Formatting starts only after you click the button bearing the target drive letter. This erases all files on the selected volume.
+
+### Changes in v1.3.6.23
 
 - Both modes now run the same four-channel test. The home screen reports the slower of the two aggregate write averages. Results from previous versions use a different workload.
 - If another copy is using the volume, the app waits and checks the device again. Start the test manually once the volume is free.
@@ -48,6 +53,8 @@ These examples use simulated devices and test data.
 ![Copy an image or save a PNG](assets/image-options.png)
 
 ![Four-channel test in professional mode](assets/pro-live.png)
+
+![Quick-format confirmation for a simulated drive](assets/format-confirm.png)
 
 ## Safety and privacy
 
