@@ -14,19 +14,19 @@
 
 ## 下载最新版本
 
-当前稳定版为 **v1.3.6.24**。下载下方 EXE，放在电脑本地文件夹，双击即可运行。使用旧版的用户也可以点击首页右下角的版本号检查更新。
+当前稳定版为 **v1.3.6.25**。下载下方 EXE，放在电脑本地文件夹，双击即可运行。使用旧版的用户也可以点击首页右下角的版本号检查更新。
 
 | 发布源 | 适合场景 | 下载 |
 | --- | --- | --- |
-| [Gitee 国内发布源](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.24) | 中国大陆优先 | [下载 EXE](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.24.exe) |
-| [GitHub 备用发布源](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.24) | 海外或备用下载 | [下载 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.24/LynkDriveCheck-1.3.6.24.exe) |
+| [Gitee 国内发布源](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.25) | 中国大陆优先 | [下载 EXE](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.25.exe) |
+| [GitHub 备用发布源](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.25) | 海外或备用下载 | [下载 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.25/LynkDriveCheck-1.3.6.25.exe) |
 
-两个下载地址提供相同的 Windows 单文件（827,392 字节）。建议从上方链接直接下载 EXE，平台自动生成的源码压缩包包含多个历史版本。
+两个下载地址提供相同的 Windows 单文件（834,048 字节）。建议从上方链接直接下载 EXE，平台自动生成的源码压缩包包含多个历史版本。
 
 文件 SHA-256
 
 ```text
-F8F4A8A047779B07E5D75ABFF955DD8043759A71F90A0951C83CA4CEBDA3C825
+E156784EB8E2358E2EFF338470CA2AAD601B79F6D76C219555C5C48587466AE3
 ```
 
 [English](README.en.md)
@@ -81,6 +81,8 @@ F8F4A8A047779B07E5D75ABFF955DD8043759A71F90A0951C83CA4CEBDA3C825
 
 - **复制文字**　简洁版提供结论和关键数据，专业版还会附上停顿、模拟录制和抽检详情。
 - **图片报告**　点开后选择「复制图片」，在聊天窗口按 Ctrl + V 粘贴。也可以选择「保存为 PNG…」发送文件。
+
+显示「已复制」后即可粘贴报告，关闭软件后仍可粘贴。如果按钮显示「剪贴板忙」，请稍后再点一次。
 
 普通检测的可录时长跟随首页的「剩余空间」或「整盘容量」。深度验容只说明实际核对的区域。报告在本机生成，包含设备型号、格式、容量和测量结果，省略盘符、卷标、序列号和本地文件路径。请在换盘或重新检测前保存需要的报告。
 
@@ -194,7 +196,12 @@ F8F4A8A047779B07E5D75ABFF955DD8043759A71F90A0951C83CA4CEBDA3C825
 - 故障、断电或掉盘时仍可能遗留临时文件。遇到这种情况请先用 Windows 检查磁盘，再决定是否继续使用。
 - 深度验容和格式化都可能产生大量写入或清空数据，请在确认备份后操作。
 
-## v1.3.6.24 更新说明
+## v1.3.6.25 更新说明
+
+- 修复测速和深度验容报告已能粘贴，按钮仍提示「复制失败」的问题。文字和图片都适用。
+- 剪贴板被短暂占用时自动重试。如果你在等待期间复制了其他内容，软件会保留你最新复制的内容。
+
+### v1.3.6.24
 
 - 修复快速格式化窗口右侧的警告、输入框和按钮被截断的问题。长设备名可换行，窗口会随内容调整高度。
 - 确认口令简化为「确认」两个字。标题和操作按钮均显示目标盘符，保留备份勾选、管理员授权和设备复核。

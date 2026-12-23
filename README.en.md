@@ -13,19 +13,24 @@
 
 ## Latest release
 
-**v1.3.6.24** · [中文版](README.md)
+**v1.3.6.25** · [中文版](README.md)
 
-[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.24.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.24/LynkDriveCheck-1.3.6.24.exe)
+[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.25.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.25/LynkDriveCheck-1.3.6.25.exe)
 
-Both links serve the same 827,392-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
+Both links serve the same 834,048-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
 
 SHA-256
 
 ```text
-F8F4A8A047779B07E5D75ABFF955DD8043759A71F90A0951C83CA4CEBDA3C825
+E156784EB8E2358E2EFF338470CA2AAD601B79F6D76C219555C5C48587466AE3
 ```
 
-## What's new in v1.3.6.24
+## What's new in v1.3.6.25
+
+- Fixed a message that said copying had failed even when you could paste the report. This affected both text and image reports for speed tests and capacity checks.
+- The app retries briefly when the clipboard is busy. If you copy something else during that time, the app leaves your newer content intact.
+
+### Changes in v1.3.6.24
 
 - The quick-format dialog now wraps long device names and adapts to the available window size. The warning, input field and action buttons stay visible.
 - Verify the drive letter, model and capacity, then tick the backup checkbox. Type **确认** to enable the button. Formatting starts only after you click the button bearing the target drive letter. This erases all files on the selected volume.

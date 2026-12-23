@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.24",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.24/LynkDriveCheck-1.3.6.24.exe",
-  "sha256": "F8F4A8A047779B07E5D75ABFF955DD8043759A71F90A0951C83CA4CEBDA3C825",
-  "sizeBytes": 827392,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.24",
-  "notes": "修复快速格式化窗口右侧显示不全的问题。核对设备并勾选备份后，只需输入「确认」，再点击标有盘符的格式化按钮。"
+  "version": "1.3.6.25",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.25/LynkDriveCheck-1.3.6.25.exe",
+  "sha256": "E156784EB8E2358E2EFF338470CA2AAD601B79F6D76C219555C5C48587466AE3",
+  "sizeBytes": 834048,
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.25",
+  "notes": "修复文字和图片报告已复制却提示「复制失败」的问题。剪贴板被短暂占用时会自动重试，持续占用时提示「剪贴板忙」。"
 }
