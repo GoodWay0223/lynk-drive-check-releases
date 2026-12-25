@@ -1,10 +1,11 @@
 <div align="center">
   <img src="assets/banner.svg" alt="LynkDriveCheck project banner" width="100%" />
-  <p><strong>Windows local storage diagnostics</strong> for Lynk & Co 07 / 08 four-channel dashcam storage</p>
+  <p><strong>Windows and macOS local storage diagnostics</strong> for Lynk & Co 07 / 08 four-channel dashcam storage</p>
   <p>
     <a href="https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/latest"><img src="https://img.shields.io/badge/Gitee-primary%20mirror-C62828?style=flat-square&logo=gitee" alt="Gitee" /></a>
     <a href="https://github.com/GoodWay0223/lynk-drive-check-releases/releases/latest"><img src="https://img.shields.io/badge/GitHub-backup%20mirror-181717?style=flat-square&logo=github" alt="GitHub" /></a>
     <img src="https://img.shields.io/badge/Windows-8%2F8.1%2F10%2F11-2674D9?style=flat-square&logo=windows" alt="Windows" />
+    <img src="https://img.shields.io/badge/macOS-13%2B-1D1D1F?style=flat-square&logo=apple" alt="macOS" />
     <img src="https://img.shields.io/badge/.NET%20Framework-4.5%2B-512BD4?style=flat-square&logo=dotnet" alt=".NET Framework" />
   </p>
 </div>
@@ -14,6 +15,8 @@
 ## Latest release
 
 **v1.3.6.27** · [中文版](README.md)
+
+### Windows
 
 [Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.27.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27.exe)
 
@@ -25,8 +28,36 @@ SHA-256
 B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
 ```
 
+### macOS
+
+Requires macOS 13 or newer. Open Apple menu → **About This Mac** to see which chip you have.
+
+| Your Mac | Download |
+| --- | --- |
+| Apple silicon (M1 or later) | [DMG for Apple silicon](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) |
+| Intel | [DMG for Intel](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) |
+
+The app is free and is not notarized by Apple, so macOS blocks it the first time you open it.
+
+1. Open the DMG, drag the app to Applications and double-click it there.
+2. When macOS says that the app was not opened, click **Done**. Do not move it to the Trash.
+3. Open **System Settings → Privacy & Security**, scroll down to **Security**, click **Open Anyway** and confirm.
+4. When macOS asks whether the app may access files on a removable volume, click **Allow**. The app cannot test the card without it.
+
+![Allow the app in System Settings after the first launch was blocked](assets/mac-first-open.gif)
+
+The Mac version uses the same test and the same rules as the Windows version. It is in Chinese and only tests external storage. Deep capacity verification, formatting, image reports and automatic updates are not included yet. The Apple silicon build was tested in full with a memory card. **The Intel build has not been run on an Intel Mac yet.** Only its architecture and signature were checked.
+
+SHA-256
+
+```text
+DB53F8B5B8C7B83B2445139C22BAE91CA08573DDEEE4C164ADA46A827BC89D87  LynkDriveCheck-1.3.6.27-mac-arm64.dmg
+FFEFFC9206BA4E0B6BBA0C71B5329385AACB8A007CCC98C64A642F18F590F519  LynkDriveCheck-1.3.6.27-mac-x64.dmg
+```
+
 ## What's new in v1.3.6.27
 
+- There is now a Mac version for Apple silicon and Intel. The Windows files have not changed.
 - A short disconnection no longer ends the test. The app waits until the same volume is back, repeats the request and counts the dropout separately. A dropout points to the port, cable, card reader or card contact. It is no longer treated as slow storage. If the connection keeps dropping, the app stops writing to protect the files on the drive. This applies to speed tests and capacity checks.
 - After an interruption, one click on **重新识别** (identify again) is enough to test again. The confirmation added in v1.3.6.26 is gone.
 - The rules were checked against about 43 minutes of real recordings. The four channels average 2.60 MB/s in total, and the car collects 16 MiB per channel in memory before it writes. A single pause of one second is now only reported. If the slowest ten-second window does not exceed 10 MB/s, the app suggests another run. The recording simulation now writes like the car, in batches of 16 MiB per channel, and fails if a batch is not stored within 12 seconds. Both average write speeds must still exceed 10 MB/s.

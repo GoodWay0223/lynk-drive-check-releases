@@ -1,10 +1,11 @@
 <div align="center">
   <img src="assets/banner.svg" alt="熊猫领克 07/08 四向行车记录仪存储检测器项目头图" width="100%" />
-  <p><strong>Windows 本地存储检测工具</strong> · 面向领克 07/08 EM-P 四向行车记录仪的选盘参考</p>
+  <p><strong>Windows 和 Mac 本地存储检测工具</strong> · 面向领克 07/08 EM-P 四向行车记录仪的选盘参考</p>
   <p>
     <a href="https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/latest"><img src="https://img.shields.io/badge/Gitee-国内发布源-C62828?style=flat-square&logo=gitee" alt="Gitee release" /></a>
     <a href="https://github.com/GoodWay0223/lynk-drive-check-releases/releases/latest"><img src="https://img.shields.io/badge/GitHub-备用发布源-181717?style=flat-square&logo=github" alt="GitHub release" /></a>
     <img src="https://img.shields.io/badge/Windows-8%2F8.1%2F10%2F11-2674D9?style=flat-square&logo=windows" alt="Windows" />
+    <img src="https://img.shields.io/badge/macOS-13%2B-1D1D1F?style=flat-square&logo=apple" alt="macOS" />
     <img src="https://img.shields.io/badge/.NET%20Framework-4.5%2B-512BD4?style=flat-square&logo=dotnet" alt=".NET Framework" />
     <img src="https://img.shields.io/badge/AI-不依赖-2E9B63?style=flat-square" alt="No AI dependency" />
   </p>
@@ -14,7 +15,11 @@
 
 ## 下载最新版本
 
-当前稳定版为 **v1.3.6.27**。下载下方 EXE，放在电脑本地文件夹，双击即可运行。使用旧版的用户也可以点击首页右下角的版本号检查更新。
+当前稳定版为 **v1.3.6.27**，有 Windows 版和 [Mac 版](#mac-版)。
+
+### Windows 版
+
+下载下方 EXE，放在电脑本地文件夹，双击即可运行。使用旧版的用户也可以点击首页右下角的版本号检查更新。
 
 | 发布源 | 适合场景 | 下载 |
 | --- | --- | --- |
@@ -27,6 +32,39 @@
 
 ```text
 B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
+```
+
+### Mac 版
+
+支持 macOS 13 及以上。点屏幕左上角的苹果图标，打开「关于本机」，看「芯片」或「处理器」一栏再选：
+
+| 关于本机里写着 | 下载 |
+| --- | --- |
+| Apple M1、M2 等 M 系列 | [下载 Apple 芯片版](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) |
+| Intel | [下载 Intel 版](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) |
+
+**首次打开**
+
+软件免费，没有购买苹果的付费签名和公证，所以第一次打开会被系统拦截，需要手动放行一次。
+
+1. 打开下载的 DMG，把「熊猫领克存储检测器」拖进「应用程序」，再从「应用程序」里双击打开。
+2. 系统提示「未打开」时点「完成」，不要点「移到废纸篓」。
+3. 打开「系统设置 → 隐私与安全性」，往下找到「安全性」，点「仍要打开」，再确认一次。较新的系统里，这一页叫「隐私与安全」。
+4. 软件打开后，系统会询问能否访问可移除的宗卷，点「允许」。不允许就没法检测存储卡。
+
+![首次打开被拦截时，在系统设置里点仍要打开](assets/mac-first-open.gif)
+
+**和 Windows 版的区别**
+
+- 判定规则和检测流程与 Windows 版一致，只检测外接存储。
+- 暂时没有深度验容、格式化、图片报告和自动更新。需要深度验容或格式化时请用 Windows 版，新版本请回到本页下载。
+- Apple 芯片版已在真机上用存储卡完整测过。**Intel 版还没有在 Intel 电脑上运行过**，只核对了安装包的架构和签名。
+
+Mac 安装包 SHA-256
+
+```text
+DB53F8B5B8C7B83B2445139C22BAE91CA08573DDEEE4C164ADA46A827BC89D87  LynkDriveCheck-1.3.6.27-mac-arm64.dmg
+FFEFFC9206BA4E0B6BBA0C71B5329385AACB8A007CCC98C64A642F18F590F519  LynkDriveCheck-1.3.6.27-mac-x64.dmg
 ```
 
 [English](README.en.md)
@@ -227,6 +265,7 @@ B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
 
 ## v1.3.6.27 更新说明
 
+- 新增 Mac 版，分 Apple 芯片和 Intel 两个安装包，判定规则和 Windows 版一致。Windows 版的文件没有变化。
 - 连接短暂断开时不再直接中断。软件会等同一个存储卷恢复后接着测，并单独显示「断开 N 次」。断开说明接口、数据线、读卡器或存储卡接触有问题，不再当作存储设备太慢。反复断开时会停止写入，保护盘里的文件。测速和深度验容都适用。
 - 中断后点一次「重新识别」就能马上再测，去掉了上一版的确认窗口。
 - 判定标准按一段约 43 分钟的实车录像重新核对。四路合计平均 2.60 MB/s，每路在内存中攒满 16 MiB 才写一次盘。单次停顿 1 秒现在只作记录，最慢 10 秒不超过 10 MB/s 时改为建议复测。全视模拟也改成实车的写法，每路攒满 16 MiB 集中写一批，12 秒没写完才判为跟不上。
