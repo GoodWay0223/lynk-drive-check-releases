@@ -13,19 +13,25 @@
 
 ## Latest release
 
-**v1.3.6.25** · [中文版](README.md)
+**v1.3.6.26** · [中文版](README.md)
 
-[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.25.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.25/LynkDriveCheck-1.3.6.25.exe)
+[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.26.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.26/LynkDriveCheck-1.3.6.26.exe)
 
-Both links serve the same 834,048-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
+Both links serve the same 838,144-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
 
 SHA-256
 
 ```text
-E156784EB8E2358E2EFF338470CA2AAD601B79F6D76C219555C5C48587466AE3
+B751277B121F4D1C47AC0F67E4669A9D54A867B4E14E51AF6D6D92EA8DAD62EF
 ```
 
-## What's new in v1.3.6.25
+## What's new in v1.3.6.26
+
+- When a device fault stops a test, the app now checks that the space used by its temporary files has been freed. If some of it is still in use, the home screen, the details and the report show how much. Earlier versions could still say that the files had been cleaned up. This applies to speed tests and capacity checks.
+- Identifying the drive again no longer hides the last fault. The home screen keeps showing it, and the app asks whether you have backed up and checked the drive before it writes again.
+- Messages after an interrupted write now include the next steps. For Windows error 1110, they mention poor contact or a device fault as possible causes.
+
+### Changes in v1.3.6.25
 
 - Fixed a message that said copying had failed even when you could paste the report. This affected both text and image reports for speed tests and capacity checks.
 - The app retries briefly when the clipboard is busy. If you copy something else during that time, the app leaves your newer content intact.
@@ -65,7 +71,7 @@ These examples use simulated devices and test data.
 
 Back up important files before testing. Use the default mode for external USB drives. Professional mode also shows eligible internal data volumes. Deep capacity verification writes to most of the available space. It can put existing files at risk on a counterfeit drive. Quick formatting erases the selected volume and requires separate confirmation and elevation.
 
-A crash, disconnection or loss of power may leave temporary files behind. The app analyses recording folders locally and does not upload recordings. Test the drive in your vehicle before relying on it.
+A crash, disconnection or loss of power may leave temporary files behind, or space that stays in use after the files are gone. If that happens, back up your files and check the drive with Windows before you use it again. The app analyses recording folders locally and does not upload recordings. Test the drive in your vehicle before relying on it.
 
 ## Platform and updates
 
