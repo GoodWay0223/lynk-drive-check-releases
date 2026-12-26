@@ -15,7 +15,9 @@
 
 ## 下载最新版本
 
-当前稳定版为 **v1.3.6.27**，有 Windows 版和 [Mac 版](#mac-版)。
+Windows **v1.3.6.28** · [Mac **v1.3.6.27**](#mac-版)
+
+遇到问题可反馈@熊猫长得像钢琴
 
 ### Windows 版
 
@@ -23,15 +25,15 @@
 
 | 发布源 | 适合场景 | 下载 |
 | --- | --- | --- |
-| [Gitee 国内发布源](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.27) | 中国大陆优先 | [下载 EXE](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.27.exe) |
-| [GitHub 备用发布源](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.27) | 海外或备用下载 | [下载 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27.exe) |
+| [Gitee 国内发布源](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.28) | 中国大陆优先 | [下载 EXE](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.28.exe) |
+| [GitHub 备用发布源](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.28) | 海外或备用下载 | [下载 EXE](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.28/LynkDriveCheck-1.3.6.28.exe) |
 
 两个下载地址提供相同的 Windows 单文件（849,408 字节）。建议从上方链接直接下载 EXE，平台自动生成的源码压缩包包含多个历史版本。
 
 文件 SHA-256
 
 ```text
-B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
+B3392390812220117334CBDD272795B8CAD1364A86884B3C55E117BF5A37DDF6
 ```
 
 ### Mac 版
@@ -265,7 +267,11 @@ DF7E07245E66B4B6256D5F611B98E9C04CE28095059AFA2DDF60F1A09BBD2F8F  LynkDriveCheck
 - 故障、断电或掉盘时仍可能遗留临时文件，也可能文件已删除而空间没有释放。检测因故障中断后，软件会核对并提示。遇到这种情况请先备份，用 Windows 检查磁盘，再决定是否继续使用。
 - 深度验容和格式化都可能产生大量写入或清空数据，请在确认备份后操作。
 
-## v1.3.6.27 更新说明
+## v1.3.6.28 更新说明
+
+Windows 版在「版本与更新」、「发现新版本」和抖音名片下方新增提示「遇到问题可反馈@熊猫长得像钢琴」。检测流程和判定标准保持不变。
+
+### v1.3.6.27
 
 - 新增 Mac 版，分 Apple 芯片和 Intel 两个安装包，判定规则和 Windows 版一致。Windows 版的文件没有变化。
 - 连接短暂断开时不再直接中断。软件会等同一个存储卷恢复后接着测，并单独显示「断开 N 次」。断开说明接口、数据线、读卡器或存储卡接触有问题，不再当作存储设备太慢。反复断开时会停止写入，保护盘里的文件。测速和深度验容都适用。

@@ -1,9 +1,9 @@
 {
   "product": "LynkDriveCheck",
-  "version": "1.3.6.27",
-  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27.exe",
-  "sha256": "B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE",
+  "version": "1.3.6.28",
+  "downloadUrl": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.28/LynkDriveCheck-1.3.6.28.exe",
+  "sha256": "B3392390812220117334CBDD272795B8CAD1364A86884B3C55E117BF5A37DDF6",
   "sizeBytes": 849408,
-  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.27",
-  "notes": "连接短暂断开时会等同一个盘恢复后接着测，单独显示断开次数，不再当作存储设备的问题。中断后点一次「重新识别」就能再测。判定标准按实车录像重新核对。"
+  "releasePage": "https://github.com/GoodWay0223/lynk-drive-check-releases/releases/tag/v1.3.6.28",
+  "notes": "在更新窗口和抖音名片下方新增提示「遇到问题可反馈@熊猫长得像钢琴」。检测流程和判定标准不变。"
 }

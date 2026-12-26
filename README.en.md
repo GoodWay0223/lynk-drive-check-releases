@@ -14,18 +14,18 @@
 
 ## Latest release
 
-**v1.3.6.27** · [中文版](README.md)
+Windows **v1.3.6.28** · macOS **v1.3.6.27** · [中文版](README.md)
 
 ### Windows
 
-[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.27.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27.exe)
+[Download for Windows from Gitee](https://gitee.com/GoodWay0223/lynk-drive-check-releases/raw/master/LynkDriveCheck-1.3.6.28.exe) · [Download for Windows from GitHub](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.28/LynkDriveCheck-1.3.6.28.exe)
 
 Both links serve the same 849,408-byte executable. Save it to a writable folder on your computer, outside the drive you want to test. If you already have the app, click the version number in the bottom-right corner to check for updates.
 
 SHA-256
 
 ```text
-B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
+B3392390812220117334CBDD272795B8CAD1364A86884B3C55E117BF5A37DDF6
 ```
 
 ### macOS
@@ -57,7 +57,11 @@ SHA-256
 DF7E07245E66B4B6256D5F611B98E9C04CE28095059AFA2DDF60F1A09BBD2F8F  LynkDriveCheck-1.3.6.27-mac-x64.dmg
 ```
 
-## What's new in v1.3.6.27
+## What's new in v1.3.6.28
+
+The Windows app now shows the feedback contact “遇到问题可反馈@熊猫长得像钢琴” in both update dialogs and below the Douyin QR code. The tests and rating criteria are unchanged.
+
+### Changes in v1.3.6.27
 
 - There is now a Mac version for Apple silicon and Intel. The Windows files have not changed.
 - A short disconnection no longer ends the test. The app waits until the same volume is back, repeats the request and counts the dropout separately. A dropout points to the port, cable, card reader or card contact. It is no longer treated as slow storage. If the connection keeps dropping, the app stops writing to protect the files on the drive. This applies to speed tests and capacity checks.
