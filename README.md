@@ -36,12 +36,14 @@ B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
 
 ### Mac 版
 
+**2026 年 12 月 26 日** 更新了两个 DMG 的安装窗口，访达显示隐藏文件时也能看清安装说明。App 未变，已安装的用户无需重装。
+
 支持 macOS 13 及以上。点屏幕左上角的苹果图标，打开「关于本机」，看「芯片」或「处理器」一栏再选：
 
-| 关于本机里写着 | 下载 |
-| --- | --- |
-| Apple M1、M2 等 M 系列 | [下载 Apple 芯片版](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) |
-| Intel | [下载 Intel 版](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) |
+| 关于本机里写着 | Gitee（中国大陆优先） | GitHub（海外或备用） |
+| --- | --- | --- |
+| Apple M1、M2 等 M 系列 | [下载 Apple 芯片版](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) | [下载 Apple 芯片版](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) |
+| Intel | [下载 Intel 版](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) | [下载 Intel 版](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) |
 
 **首次打开**
 
@@ -63,8 +65,8 @@ B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
 Mac 安装包 SHA-256
 
 ```text
-DB53F8B5B8C7B83B2445139C22BAE91CA08573DDEEE4C164ADA46A827BC89D87  LynkDriveCheck-1.3.6.27-mac-arm64.dmg
-FFEFFC9206BA4E0B6BBA0C71B5329385AACB8A007CCC98C64A642F18F590F519  LynkDriveCheck-1.3.6.27-mac-x64.dmg
+65242279082932BD81E591B3BF5942042FD2C6AF158F82062D35F40A3D2F9F4D  LynkDriveCheck-1.3.6.27-mac-arm64.dmg
+DF7E07245E66B4B6256D5F611B98E9C04CE28095059AFA2DDF60F1A09BBD2F8F  LynkDriveCheck-1.3.6.27-mac-x64.dmg
 ```
 
 [English](README.en.md)

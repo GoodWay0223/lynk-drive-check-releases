@@ -30,12 +30,14 @@ B3D68C8743F87EF929CA99BDDDD03FF7E8D2818B2C1568EF6A22B5A07EABC3FE
 
 ### macOS
 
+**December 26, 2026.** Both DMGs were repackaged to keep the installation steps visible when Finder shows hidden files. The app is unchanged. If you already installed it, you can keep using it.
+
 Requires macOS 13 or newer. Open Apple menu → **About This Mac** to see which chip you have.
 
-| Your Mac | Download |
-| --- | --- |
-| Apple silicon (M1 or later) | [DMG for Apple silicon](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) |
-| Intel | [DMG for Intel](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) |
+| Your Mac | Gitee | GitHub |
+| --- | --- | --- |
+| Apple silicon (M1 or later) | [DMG for Apple silicon](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) | [DMG for Apple silicon](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-arm64.dmg) |
+| Intel | [DMG for Intel](https://gitee.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) | [DMG for Intel](https://github.com/GoodWay0223/lynk-drive-check-releases/releases/download/v1.3.6.27/LynkDriveCheck-1.3.6.27-mac-x64.dmg) |
 
 The app is free and is not notarized by Apple, so macOS blocks it the first time you open it.
 
@@ -51,8 +53,8 @@ The Mac version uses the same test and the same rules as the Windows version. It
 SHA-256
 
 ```text
-DB53F8B5B8C7B83B2445139C22BAE91CA08573DDEEE4C164ADA46A827BC89D87  LynkDriveCheck-1.3.6.27-mac-arm64.dmg
-FFEFFC9206BA4E0B6BBA0C71B5329385AACB8A007CCC98C64A642F18F590F519  LynkDriveCheck-1.3.6.27-mac-x64.dmg
+65242279082932BD81E591B3BF5942042FD2C6AF158F82062D35F40A3D2F9F4D  LynkDriveCheck-1.3.6.27-mac-arm64.dmg
+DF7E07245E66B4B6256D5F611B98E9C04CE28095059AFA2DDF60F1A09BBD2F8F  LynkDriveCheck-1.3.6.27-mac-x64.dmg
 ```
 
 ## What's new in v1.3.6.27
